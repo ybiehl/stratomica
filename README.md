@@ -96,8 +96,7 @@ Three runnable scripts with synthetic data are in `examples/`.
 
 ## Documentation
 
-API reference and guides: see the `docs` folder of the project or the hosted
-documentation linked from the repository description once published.
+User guide and API reference: https://stratomica.readthedocs.io
 
 ## Citing
 

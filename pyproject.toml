@@ -49,11 +49,7 @@ dependencies = [
 [project.urls]
 Homepage = "https://github.com/ybiehl/stratomica"
 Repository = "https://github.com/ybiehl/stratomica"
-Documentation = "https://github.com/ybiehl/stratomica#readme"
+Documentation = "https://stratomica.readthedocs.io"
 
 [tool.setuptools.packages.find]
-include = [
-    "sib_py_fast*",
-    "substra_py*",
-    "substra_py_gaussian*"
-]
+where = ["src"]
