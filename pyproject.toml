@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stratomica"
+version = "0.1.0"
+description = "Supervised biclustering for patient stratification: SIB, SUBSTRA and a Gaussian SUBSTRA extension."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE.txt"]
+authors = [
+    {name = "Yannick Biehl"},
+    {name = "Catherine R. Jutzeler"},
+    {name = "Alejandro Cisterna-Garcia"},
+    {name = "Albert Belenguer Llorens"}
+]
+keywords = [
+    "biclustering",
+    "patient stratification",
+    "supervised learning",
+    "SUBSTRA",
+    "SIB",
+    "transcriptomics",
+    "bioinformatics"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Bio-Informatics"
+]
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "scikit-learn",
+    "torch",
+    "joblib",
+    "numba"
+]
+
+[project.urls]
+Homepage = "https://github.com/ybiehl/stratomica"
+Repository = "https://github.com/ybiehl/stratomica"
+Documentation = "https://github.com/ybiehl/stratomica#readme"
+
+[tool.setuptools.packages.find]
+include = [
+    "sib_py_fast*",
+    "substra_py*",
+    "substra_py_gaussian*"
+]

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use Stratomica, please cite it as below."
+title: "Stratomica: supervised biclustering for patient stratification in Python"
+type: software
+version: 0.1.0
+date-released: 2026-11-07
+license: GPL-3.0-or-later
+repository-code: "https://github.com/ybiehl/stratomica"
+authors:
+  - family-names: Biehl
+    given-names: Yannick
+    affiliation: "ETH Zurich"
+  - family-names: Jutzeler
+    given-names: Catherine R.
+    affiliation: "ETH Zurich"
+  - family-names: Cisterna-Garcia
+    given-names: Alejandro
+    affiliation: "ETH Zurich"
+  - family-names: Belenguer Llorens
+    given-names: Albert
+    affiliation: "ETH Zurich"
+keywords:
+  - biclustering
+  - patient stratification
+  - supervised learning
+  - bioinformatics
