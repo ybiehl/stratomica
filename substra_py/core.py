@@ -793,13 +793,27 @@ def train(data, labels,
     Parameters
     ----------
     data : array_like, shape (n_genes, n_samples)
-        Binary expression values in ``{0, 1}``; internally shifted to
-        ``{1, 2}`` as in R.
+        Binary feature values in ``{0, 1}`` (any two-valued integer coding
+        is accepted; it is shifted internally).
     labels : array_like, shape (n_samples,)
         Integer phenotype labels in ``{0, …, Nv-1}`` (or any contiguous
         integer set); internally shifted so labels start at 1.
-    magnitude, phase_1_ite, phase_2_ite, alpha_l, alpha_p, alpha_t, alpha_e :
-        Match the R reference defaults.
+    magnitude : float
+        Initial feature weight and Phase-II gradient step size. Tune via
+        cross-validation (see :func:`tune`).
+    phase_1_ite, phase_2_ite : int
+        Maximum number of Gibbs sweeps in Phase I (unsupervised burn-in,
+        stopped early once the sample clustering stabilises) and Phase II
+        (feature-weight updates).
+    alpha_l : float
+        Dirichlet concentration of the phenotype model linking sample
+        clusters to labels.
+    alpha_p, alpha_t : float
+        Chinese-restaurant-process concentrations for the sample (column)
+        and feature (row) clusterings; larger values favour more clusters.
+    alpha_e : float
+        Strength of the symmetric Beta prior on each bicluster's emission
+        probability.
     verbose : bool
         Print per-sweep diagnostics (slower — computes training AUC).
     rng : np.random.Generator, optional
@@ -807,7 +821,7 @@ def train(data, labels,
         one is seeded from entropy.
     auc_on_train : bool
         If True (default) compute training AUC at the end of each Phase-II
-        sweep to track the best model (R semantics). Set False to skip for
+        sweep and return the best-scoring model. Set False to skip for
         speed; the final-iteration model is returned instead.
 
     Returns
