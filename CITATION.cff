@@ -24,3 +24,39 @@ keywords:
   - patient stratification
   - supervised learning
   - bioinformatics
+references:
+  - type: article
+    title: "Supervised Integrative Biclustering with applications to Alzheimer's Disease"
+    authors:
+      - family-names: Yang
+        given-names: Kaifeng
+      - family-names: Chekouo
+        given-names: Thierry
+      - family-names: Safo
+        given-names: Sandra E.
+    year: 2025
+    identifiers:
+      - type: other
+        value: "arXiv:2505.04830"
+    url: "https://arxiv.org/abs/2505.04830"
+  - type: article
+    title: "SUBSTRA: Supervised Bayesian Patient Stratification"
+    authors:
+      - family-names: Khakabimamaghani
+        given-names: Sahand
+      - family-names: Kelkar
+        given-names: Yogeshwar D.
+      - family-names: Grande
+        given-names: Bruno M.
+      - family-names: Morin
+        given-names: Ryan D.
+      - family-names: Ester
+        given-names: Martin
+      - family-names: Ziemek
+        given-names: Daniel
+    journal: Bioinformatics
+    volume: 35
+    issue: 18
+    start: 3263
+    end: 3272
+    year: 2019

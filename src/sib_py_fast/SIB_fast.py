@@ -32,6 +32,16 @@ the engine entry points (``solve_bicluster_v0`` /
 ``solve_bicluster_v0_change_lambda`` for fitting, ``predict_uw`` for
 out-of-sample inference, and ``assign_sample_cluster`` / ``assign_var_cluster``
 for summarisation).
+
+Attribution
+-----------
+Adapted from the Python engine of the ``SupervisedIntegrativeBic`` R package by
+Kaifeng Yang, Thierry Chekouo and Sandra E. Safo
+(https://github.com/KevenY/SupervisedIntegrativeBiclustering), used with the
+authors' permission. Modified by Yannick Biehl (2026): batched tensor
+operations, in-place parameter updates and fused objective evaluations.
+Method: Yang, Chekouo & Safo (2025), "Supervised Integrative Biclustering with
+applications to Alzheimer's Disease", arXiv:2505.04830.
 """
 
 import numpy

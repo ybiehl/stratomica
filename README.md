@@ -110,4 +110,5 @@ If you use Stratomica in your research, please cite the software (see
 
 ## License
 
-GPL-3.0-or-later. See `LICENSE.txt`.
+GPL-3.0-or-later. See `LICENSE.txt`. The SIB and SUBSTRA packages build on the original
+authors' code; see `NOTICE.md` for the credits.
