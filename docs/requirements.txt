@@ -1,0 +1,7 @@
+# Documentation build dependencies (used locally and by Read the Docs).
+# The library itself must be installed as well: `pip install .` from the
+# repository root.
+sphinx>=9
+furo
+myst-parser
+sphinx-copybutton
